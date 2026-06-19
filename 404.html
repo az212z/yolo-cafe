@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الصفحة غير موجودة | يولو كافيه</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:"Tajawal",system-ui,sans-serif;background:#0e0e10;color:#f4f5f6;
+    min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:24px;
+  }
+  .pulse{width:220px;height:46px;color:#16b0a4;margin-bottom:18px}
+  .word{font-family:"Fredoka",sans-serif;font-weight:700;color:#16b0a4;font-size:1.6rem;letter-spacing:.06em}
+  h1{font-size:clamp(3rem,16vw,6rem);font-weight:900;line-height:1;margin:14px 0 6px;color:#16b0a4}
+  p{color:#aab0b6;font-size:1.1rem;max-width:42ch;margin:0 auto 28px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;background:#16b0a4;color:#06302d;
+    font-weight:700;padding:14px 30px;border-radius:999px;text-decoration:none;min-height:48px;
+    transition:transform .16s cubic-bezier(.23,1,.32,1);
+  }
+  .btn:active{transform:scale(.97)}
+  :focus-visible{outline:3px solid #16b0a4;outline-offset:3px}
+</style>
+</head>
+<body>
+  <span class="word">YOLO</span>
+  <svg class="pulse" viewBox="0 0 200 46" aria-hidden="true">
+    <path d="M0 23 H62 L74 6 L94 40 L108 16 L118 23 H200" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h1>404</h1>
+  <p>الصفحة اللي تدوّر عليها مو موجودة، بس فنجانك دايم جاهز.</p>
+  <a class="btn" href="/yolo-cafe/">العودة للرئيسية</a>
+</body>
+</html>
